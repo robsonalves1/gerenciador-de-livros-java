@@ -1,6 +1,6 @@
 # Documentação – Sistema de Biblioteca (Java + MySQL)
 
-Aplicação de console para gerenciar o acervo de uma biblioteca, com persistência em MySQL via JDBC.
+Aplicação de console para gerenciar o acervo de uma biblioteca, com persistência em MySQL via JDBC. O objetivo era aprender a utilizar o console com o Java e salvar os dados no banco MySQL.
 
 ## 1. Visão geral
 
@@ -158,5 +158,6 @@ No VS Code, basta abrir o `Main.java` e clicar em **Run** (ou `F5`). Se a leitur
 - Não há histórico de empréstimos: apenas o estado atual do livro é guardado.
 - Não existe cadastro de membros; o leitor é só um texto livre.
 - Credenciais estão fixas no código. O ideal é usar variáveis de ambiente ou um arquivo de configuração.
+- Mudar nome de variáveis e métodos para a língua inglesa
 <!-- - Cada operação abre uma nova conexão. Um pool, como o HikariCP, melhoraria o desempenho.
 - Sugestões de evolução: tabelas `membros` e `emprestimos` (com datas de retirada e devolução), prazo e multa por atraso, testes automatizados com JUnit e migração para Maven ou Gradle. -->
